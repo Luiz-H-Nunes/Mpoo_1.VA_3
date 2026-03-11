@@ -1,0 +1,36 @@
+# Compilação Java
+*.class
+
+# Pasta de compilação
+bin/
+target/
+out/
+
+# Eclipse
+.settings/
+.metadata/
+.classpath
+.project
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.bak
+
+# IDEs (caso abra em outras)
+.idea/
+.vscode/
+
+# Maven / Gradle
+target/
+build/
+
+# Arquivos de configuração local
+*.env
