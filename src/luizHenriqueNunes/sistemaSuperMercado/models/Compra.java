@@ -18,6 +18,13 @@ public class Compra {
 		return id;
 	}
 
+	@Override
+	public String toString() {
+		return "Compra [id=" + id + ", valor=" + valor + ", produtos=" + produtos + ", getId()=" + getId()
+				+ ", getValor()=" + getValor() + ", getProdutos()=" + getProdutos() + ", getClass()=" + getClass()
+				+ ", hashCode()=" + hashCode() + ", toString()=" + super.toString() + "]";
+	}
+
 	public void setId(int id) {
 		this.id = id;
 	}
